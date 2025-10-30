@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo">
+            <h1>TaskFlow</h1>
+        </div>
+        <ul id="menu_list">
+            <li><a href="index.html" class="selected">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        <div class="menu">
+            <i class="fa-solid fa-bars" id="menu_icon" onclick="toggleMenu()" title="open menu"></i>
+        </div>
+
+    </nav>
+
+
+    <main>
+
+        <section class="hero_section">
+            <div class="hero_left">
+                <div>
+                    <h2>Get in the Flow with <span>TaskFlow</span></h2>
+                    <p>Your friendly helper for keeping life organized. Add tasks in seconds, set priorities, and let
+                        TaskFlow guide your day effortlessly.</p>
+                    <p>No stress, no chaos. Just simple smooth productivity.</p>
+                    <button class="hero_btn">Get Started</button>
+                </div>
+            </div>
+
+            <div class="hero_right">
+                <img src="./images/hero_img.jpeg"
+                    alt="background main img">
+            </div>
+        </section>
+
+
+        <section class="features_section">
+            <div class="feat_head">
+                <h3>What It Offers</h3>
+                <div class="feat_line"></div>
+                <p>Stay organized and focused with simple tools that make every task easy</p>
+            </div>
+            <div class="features">
+                <div class="feature">
+                    <i class="fa-solid fa-clock feat_icon"></i>
+                    <h4>Smart Task Scheduling</h4>
+                    <p>Plan your day in seconds with quick task creation, priorities, and gentle reminders to keep you
+                        on track.</p>
+                </div>
+
+                <div class="feature">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <h4>Easy Progress Tracking</h4>
+                    <p>Check off tasks, see your progress grow, and stay motivated as your list gets lighter.</p>
+                </div>
+
+                <div class="feature">
+                    <i class="fa-solid fa-bell"></i>
+                    <h4>Instant Reminders</h4>
+                    <p>Get timely reminders for your tasks so nothing slips through the cracks and you stay in control
+                        all day.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="review_section">
+            <div class="review_left">
+                <img src="./images/review_img.jpeg"
+                    alt="review image">
+            </div>
+
+            <div class="review_right">
+                <div class="review">
+                    <div class="review_icon">
+                        <img src="./images/review_icon1.jpeg" alt="review icon">
+                    </div>
+                    <p>“TaskFlow made planning my day so much easier. I actually finish my to-do list now!”</p>
+                    <p>Sara M., Marketing Student</p>
+                </div>
+
+                <div class="review">
+                    <div class="review_icon">
+                        <img src="./images/review_icon2.jpeg" alt="review icon">
+                    </div>
+                    <p>“Love how simple and clean everything feels. I can manage my work without getting overwhelmed.”
+                    </p>
+                    <p>David R., Freelance Designer</p>
+                </div>
+
+                <div class="review">
+                    <div class="review_icon">
+                        <img src="./images/review_icon3.jpeg" alt="review icon">
+                    </div>
+                    <p>“The reminders keep me right on track. It’s like having a personal assistant in my pocket.”</p>
+                    <p>Emily K., Project Manager</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="price_section">
+            <h3>Choose Your Plan</h3>
+            <div class="price_line"></div>
+            <div class="prices">
+                <div class="price_box">
+                    <p>0$</p>
+                    <p>Free</p>
+                    <hr>
+                    <ul>
+                        <li> <i class="fa-solid fa-square-check"></i> Create unlimited tasks</li>
+                        <li><i class="fa-solid fa-square-check"></i> Basic reminders</li>
+                        <li><i class="fa-solid fa-square-check"></i> Simple progress tracking</li>
+                    </ul>
+                    <button>Buy Now</button>
+                </div>
+                <div class="price_box">
+                    <p>50$</p>
+                    <p>Pro</p>
+                    <hr>
+                    <ul>
+                        <li> <i class="fa-solid fa-square-check"></i> Advanced scheduling options</li>
+                        <li><i class="fa-solid fa-square-check"></i> Custom reminders</li>
+                        <li><i class="fa-solid fa-square-check"></i> Priority support</li>
+                    </ul>
+                    <button>Buy Now</button>
+                </div>
+                <div class="price_box">
+                    <p>75$</p>
+                    <p>Team</p>
+                    <hr>
+                    <ul>
+                        <li> <i class="fa-solid fa-square-check"></i> Shared task boards</li>
+                        <li><i class="fa-solid fa-square-check"></i> Team progress insights</li>
+                        <li><i class="fa-solid fa-square-check"></i> Team tools and controls</li>
+                    </ul>
+                    <button>Buy Now</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="foot_content">
+            <div class="foot_columns foot_left">
+                <h1>TaskFlow</h1>
+                <p>Simplify your schedule and stay on track. TaskFlow is here to make productivity feel natural.</p>
+            </div>
+
+            <div class="foot_columns foot_links">
+                <p>Links</p>
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Services</li>
+                    <li>Blog</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+
+            <div class="foot_columns foot_right">
+                <p>Contact</p>
+                <div>
+                    <i class="fa-solid fa-envelope"></i>
+                    <p>Contact Us: </p>
+                    <p>support@taskflow.com</p>
+                </div>
+                <div>
+                    <i class="fa-solid fa-phone"></i>
+                    <p>Phone: </p>
+                    <p>+1 (555) 123-4567</p>
+                </div>
+
+                <div>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                    <i class="fa-brands fa-whatsapp"></i>
+                </div>
+            </div>
+        </div>
+
+        <p class="foot_para">© 2025 TaskFlow by <a href="https://www.linkedin.com/in/aimanafzal-frontend/"
+                target="_blank">Aiman Afzal</a> </p>
+                
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
